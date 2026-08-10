@@ -33,10 +33,13 @@ Fine-tuned **Llama 3 8B (QLoRA → GGUF Q4)** into a bilingual (AR/EN) real-time
 
 | Project | What it does | Stack |
 |---|---|---|
+| [Medical AI Diagnostic](https://github.com/omar-abo-el-maaty/medical-ai-diagnostic) | Bilingual (AR/EN) AI radiology assistant — fine-tuned LLaVA-Med generates structured reports & risk heatmaps from X-ray/scan images | PyTorch, LLaVA-Med, LoRA, Gradio |
+| [Arabic CV Analyzer](https://github.com/omar-abo-el-maaty/arabic-cv-analyzer) | Fine-tuned AraBERT + CAMeL-BERT ensemble that scores, classifies, and gives ATS feedback on Arabic CVs | PyTorch, FastAPI, Docker |
 | [VariRank AI System](https://github.com/omar-abo-el-maaty/VariRank-AI-Models) | SEO rank classifier & viral trend detector — IEEE Victoris competition | Python, ONNX, Scikit-learn, Docker |
 | [Insurance Cost Predictor](https://github.com/omar-abo-el-maaty/insurance-cost-predictor) | End-to-end ML pipeline predicting medical insurance charges, served as a REST API | Python, Scikit-learn, FastAPI, Docker |
 | [Spam Detection & Text Recommendation](https://github.com/omar-abo-el-maaty/Spam-Detection-and-Text-Recommendation) | Spam/ham classifier + bigram-based next-word recommendation | Python, Scikit-learn, NLP |
 | [MiniLang Compiler IDE](https://github.com/omar-abo-el-maaty/MiniLang-Compiler) | A full compiler IDE built from scratch — hand-written lexer, LL(1) parser, AST, interpreter | Python, Tkinter |
+| [Minesweeper](https://github.com/omar-abo-el-maaty/Minesweeper-game) | Classic Minesweeper with a BFS-based reveal system, auto-solver, hints, undo, and flagging | Python, Tkinter |
 
 ---
 
