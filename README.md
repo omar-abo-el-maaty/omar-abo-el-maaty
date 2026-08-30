@@ -54,12 +54,6 @@ Fine-tuned **Llama 3 8B (QLoRA → GGUF Q4)** into a bilingual (AR/EN) real-time
 
 ---
 
-### 📊 GitHub Stats
-
-![Omar's GitHub Stats](https://github-readme-stats.vercel.app/api?username=omar-abo-el-maaty&show_icons=true&theme=default)
-
----
-
 ### 📫 Reach me
 
 - LinkedIn: [omar-aboelmaaty](https://www.linkedin.com/in/omar-aboelmaaty/)
