@@ -1,15 +1,16 @@
-<h1 align="center">Hi, I'm Omar Aboelmaaty 👋</h1>
-<h3 align="center">AI Engineer — LLMs, Computer Vision & Production ML Systems</h3>
+# Hi, I'm Omar Aboelmaaty 👋
 
-<p align="center">
+### AI Engineer — LLMs, Computer Vision & Production ML Systems
+
 I build and deploy end-to-end AI systems — from fine-tuning LLMs and vision models to shipping them as real APIs and live demos.
-</p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/omar-aboelmaaty/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" /></a>
-  <a href="https://huggingface.co/omaraboelmaaty"><img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black" /></a>
-  <a href="mailto:omraboelmaaty@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" /></a>
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omar-aboelmaaty/) [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black)](https://huggingface.co/omaraboelmaaty) [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:omraboelmaaty@gmail.com)
+
+---
+
+### 🎯 Currently
+
+Looking for full-time **AI Engineer** roles (LLMs / Applied AI / Computer Vision) — open to remote work and Gulf-region opportunities.
 
 ---
 
@@ -35,6 +36,7 @@ Fine-tuned **Llama 3 8B (QLoRA → GGUF Q4)** into a bilingual (AR/EN) real-time
 |---|---|---|
 | [Medical AI Diagnostic](https://github.com/omar-abo-el-maaty/medical-ai-diagnostic) | Bilingual (AR/EN) AI radiology assistant — fine-tuned LLaVA-Med generates structured reports & risk heatmaps from X-ray/scan images | PyTorch, LLaVA-Med, LoRA, Gradio |
 | [Arabic CV Analyzer](https://github.com/omar-abo-el-maaty/arabic-cv-analyzer) | Fine-tuned AraBERT + CAMeL-BERT ensemble that scores, classifies, and gives ATS feedback on Arabic CVs | PyTorch, FastAPI, Docker |
+| [CV Job Market Research](https://github.com/omar-abo-el-maaty/cv-job-market-research) | A Claude Agent Skill that turns a CV into a structured, verified, bilingual Excel research file of companies to target — real web research, fit scoring tied to actual skills, salary estimates, and an actionable shortlist | Claude Agent Skills, Python, Excel automation |
 | [VariRank AI System](https://github.com/omar-abo-el-maaty/VariRank-AI-Models) | SEO rank classifier & viral trend detector — IEEE Victoris competition | Python, ONNX, Scikit-learn, Docker |
 | [Insurance Cost Predictor](https://github.com/omar-abo-el-maaty/insurance-cost-predictor) | End-to-end ML pipeline predicting medical insurance charges, served as a REST API | Python, Scikit-learn, FastAPI, Docker |
 | [Spam Detection & Text Recommendation](https://github.com/omar-abo-el-maaty/Spam-Detection-and-Text-Recommendation) | Spam/ham classifier + bigram-based next-word recommendation | Python, Scikit-learn, NLP |
@@ -52,8 +54,14 @@ Fine-tuned **Llama 3 8B (QLoRA → GGUF Q4)** into a bilingual (AR/EN) real-time
 
 ---
 
+### 📊 GitHub Stats
+
+![Omar's GitHub Stats](https://github-readme-stats.vercel.app/api?username=omar-abo-el-maaty&show_icons=true&theme=default)
+
+---
+
 ### 📫 Reach me
 
 - LinkedIn: [omar-aboelmaaty](https://www.linkedin.com/in/omar-aboelmaaty/)
 - Hugging Face: [omaraboelmaaty](https://huggingface.co/omaraboelmaaty)
-- Email: omraboelmaaty@gmail.com
+- Email: [omraboelmaaty@gmail.com](mailto:omraboelmaaty@gmail.com)
