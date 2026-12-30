@@ -30,6 +30,20 @@ Fine-tuned **Llama 3 8B (QLoRA → GGUF Q4)** into a bilingual (AR/EN) real-time
 
 ---
 
+### 🔊 Latest Side Project — JARVIS Sound Theme
+
+**A complete, AI-generated system sound theme for GNOME** — because every Iron Man fan deserves a laptop that talks back.
+
+Covers **67 system events**, from login to power off (charger, battery, Wi-Fi, screenshots, devices, errors, messages and more), with spoken lines and short electronic tones.
+
+- **Voice pipeline:** Chatterbox TTS generates several takes per line, Whisper picks the clearest one
+- **Linux integration:** freedesktop sound theme, one-command reversible Bash installer, systemd user services for events GNOME stays silent about
+- **Favorite fix:** shutdown now waits for JARVIS to finish saying goodbye
+
+🔗 [Repo](https://github.com/omar-abo-el-maaty/jarvis-sound-theme) · [Download v1.0](https://github.com/omar-abo-el-maaty/jarvis-sound-theme/releases/tag/v1.0) · [OpenDesktop](https://www.opendesktop.org/p/2385863/)
+
+---
+
 ### 🛠 Other Things I've Built
 
 | Project | What it does | Stack |
@@ -49,7 +63,7 @@ Fine-tuned **Llama 3 8B (QLoRA → GGUF Q4)** into a bilingual (AR/EN) real-time
 
 **Languages:** Python, x86 Assembly
 **AI / ML:** PyTorch, Scikit-learn, TensorFlow, ONNX Runtime, OpenCV, Transformers, LoRA Fine-Tuning
-**Deployment:** Docker, FastAPI, Hugging Face Spaces, REST APIs, Git
+**Deployment:** Docker, FastAPI, Hugging Face Spaces, REST APIs, Git, Linux, Bash, systemd
 **Cloud (familiar):** AWS, Azure, GCP
 
 ---
